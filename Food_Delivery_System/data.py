@@ -16,6 +16,7 @@ pizza = FoodItem(102, "Margherita Pizza", "Italian", 299, 4.7)
 dosa = FoodItem(103, "Masala Dosa", "South Indian", 99, 4.8)
 biryani = FoodItem(104, "Chicken Biryani", "Main Course", 249, 4.9)
 icecream = FoodItem(105, "Chocolate Ice Cream", "Dessert", 129, 4.6)
+cookie = FoodItem(106, "Chocolate cookie", "Dessert", 59, 4.5)
 
 # -------------------------
 # Restaurants
